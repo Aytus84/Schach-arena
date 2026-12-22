@@ -18,7 +18,7 @@
 --disp:"Unbounded","Arial Black",sans-serif;--body:"Atkinson Hyperlegible","Trebuchet MS",sans-serif;--sym:"Noto Sans Symbols 2","Apple Symbols","Segoe UI Symbol","DejaVu Sans",sans-serif;color-scheme:light}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
-body{background:var(--bg);color:var(--text);font-family:var(--body);display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--body);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 button:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -26,7 +26,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:
 .brand{font-family:var(--disp);font-weight:800;letter-spacing:.04em;color:var(--hi);white-space:nowrap}
 .lvl{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
 .segs{display:flex;gap:2px;flex:1;min-width:60px}
-.segs button{flex:1;height:10px;border-radius:5px;background:var(--panel2);transition:background .3s;min-width:0}
+.segs button{flex:1;padding:0;height:10px;border-radius:5px;background:var(--panel2);transition:background .3s;min-width:0}
 .segs button.done{background:var(--mint)}.segs button.now{background:var(--sun)}.segs button.gap{margin-left:6px}
 .xp{font-family:var(--disp);font-weight:800;background:var(--panel2);border:2px solid var(--sun);border-radius:99px;padding:4px 14px;white-space:nowrap}
 .xp.pop{animation:pop .6s}
